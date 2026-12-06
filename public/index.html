@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <form id="weather-form" role="search">
+      <label for="city-input" class="sr-only">City</label>
+      <input type="text" id="city-input" placeholder="Search for a city..." autocomplete="off" required />
+      <button type="submit" class="search-btn" id="search-btn">Search</button>
+    </form>
+
+    <button type="button" class="location-btn" id="location-btn">📍 Use My Location</button>
+
+    <div class="recent" id="recent" aria-label="Recent searches"></div>
+
+    <div class="recent" id="favorites" aria-label="Favorite cities"></div>  
+    
+    <section class="card" id="card" aria-live="polite">
+      <div class="empty">
+        <div class="icon">🌍</div>
+        <p>Search for a city to see the weather</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
